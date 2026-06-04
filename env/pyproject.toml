@@ -1,0 +1,33 @@
+[project]
+name = "atherosclerosis-project"
+version = "0.1.0"
+description = "Biomarkers identification pipelines for oral and fecal microbiome"
+authors = [
+    {name = "Nina Souto Blanco",email = "nina.soutoblanco@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.9, <3.11"
+dependencies = [
+  "numpy ==1.22.4",
+  "pandas ==1.3.5",
+  "scipy ==1.8.1",
+  "scikit-learn ==1.3.2",
+  "joblib ==1.1.1",
+  "matplotlib ==3.4.3",
+  "plotnine ==0.8.0",
+  "mizani ==0.7.3",
+  "statsmodels ==0.14.1",
+  "patsy ==1.0.1",
+  "orf ==0.2.0"
+]
+
+[tool.reproducibility]
+python = "3.9.13"
+platform = "Linux x86_64 (HPC Picasso)"
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.setuptools]
+packages = []

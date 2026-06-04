@@ -1,0 +1,34 @@
+# Entornos virtuales
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter / sistema
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.out
+*.err
+
+# Resultados temporales
+results/latest/
+results/run_*/
+tmp/
+temp/
+
+# Datos originales de terceros (NO subir)
+data/
+data-extra/
+*.xlsx
+
+# Archivos locales de editor
+.vscode/
+.idea/

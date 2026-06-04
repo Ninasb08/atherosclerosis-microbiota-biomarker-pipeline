@@ -1,0 +1,80 @@
+MANIFEST DEL MATERIAL SUPLEMENTARIO
+
+Título del trabajo:
+Estudio computacional de biomarcadores microbianos en la enfermedad ateroesclerótica
+
+Autora:
+Nina Souto Blanco
+
+Descripción general:
+Inventario de los archivos depositados como material suplementario asociado al TFG.
+
+ARCHIVOS PRINCIPALES
+
+1. README.md
+   Descripción del contenido del depósito, condiciones de reutilización y nota sobre los datos no redistribuidos.
+
+2. MANIFEST_RIUMA.txt
+   Inventario de archivos y función de cada uno.
+
+3. v6_orf_fecal_biomarkers.py
+   Script principal del pipeline para el análisis de microbiota fecal.
+
+4. v6_orf_fecal_slurm.sh
+   Script de envío y ejecución del pipeline en el clúster HPC Picasso mediante SLURM.
+
+5. pyproject.toml
+   Declaración del proyecto y dependencias principales del entorno de ejecución.
+
+6. requirements.txt
+   Listado detallado de dependencias empleadas en el entorno virtual.
+
+ARCHIVOS DE RESULTADOS
+
+7. report_mfecal.json
+   Informe de consistencia de las tablas de entrada.
+
+8. metrics_summary.csv
+   Resumen global de métricas del modelo.
+
+9. metrics_by_fold.csv
+   Métricas obtenidas en cada iteración de la validación cruzada.
+
+10. predictions.csv
+    Predicciones para las muestras evaluadas.
+
+11. confusion_matrix.csv
+    Matriz de confusión acumulada del modelo.
+
+12. selected_features.csv
+    Características retenidas tras la selección de variables.
+
+13. importances_perm_selected.csv
+    Importancia global por permutación de las variables seleccionadas.
+
+14. biomarkers_top10_by_severity.csv
+    Resumen de los principales biomarcadores específicos por severidad.
+
+15. biomarkers_class_0.csv
+    Resultados detallados de biomarcadores para la clase 0.
+
+16. biomarkers_class_1.csv
+    Resultados detallados de biomarcadores para la clase 1.
+
+17. biomarkers_class_2.csv
+    Resultados detallados de biomarcadores para la clase 2.
+
+18. biomarkers_class_3.csv
+    Resultados detallados de biomarcadores para la clase 3.
+
+19. biomarkers_class_4.csv
+    Resultados detallados de biomarcadores para la clase 4.
+
+NO INCLUIDO EN EL DEPÓSITO
+
+- abundancias_mfecal.tsv
+- metadata_mfecal.tsv
+- taxonomia_mfecal.tsv
+
+Motivo:
+Los datos de entrada originales son material de terceros y no se redistribuyen en este depósito.

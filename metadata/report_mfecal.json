@@ -1,0 +1,18 @@
+{
+  "prefix": "mfecal",
+  "abtax_file": "Abundances+Taxonomy.xlsx",
+  "abtax_sheet_used": "TableS2",
+  "n_features": 3627,
+  "n_samples_in_metadata": 306,
+  "n_samples_found_in_abundance_table": 306,
+  "missing_samples_from_abundance_table": [],
+  "taxonomy_coverage_fraction": {
+    "Kingdom": 1.0,
+    "Phylum": 1.0,
+    "Class": 0.9986214502343534,
+    "Order": 0.992831541218638,
+    "Family": 0.9357595809208712,
+    "Genus": 0.8149986214502344,
+    "Species": 0.0
+  }
+}
